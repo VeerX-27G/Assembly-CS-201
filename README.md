@@ -13,6 +13,7 @@ MIPS assembly programs written for the University of Regina CS 201 labs and run 
 | `loop1.s` | Addressing Modes, Program 1 | Sums the elements of an array (`3, 4, 2, 6`). |
 | `loop2.s` | Addressing Modes, Program 2 | Sums only the array elements that are less than or equal to 1000 (`3, 1000, 2, 6, 3000`). |
 | `Peter.s` | Practice | Asks for a name and an age, then prints `<name> is <age> years old.` |
+| `MIPS sheet 1.6.pdf` | MIPS card | PDF of MIPS card |
 
 ## Running the programs
 
@@ -59,6 +60,7 @@ All conversions use integer arithmetic, so results are truncated.
 
 - Syscalls used: 1 (print integer), 4 (print string), 5 (read integer), 8 (read string), 10 (exit), 12 (read character).
 - Division uses `div` followed by `mflo` to get the quotient.
+- **Try to memorize and understand whole `MIPS sheet 1.6.pdf`. Very IMPORTANT!**
 - Arrays are walked with a pointer that advances by 4 bytes per word.
 - `vowelp` in `num-vowel.s` takes the character in `$a0` and returns 1 (vowel) or 0 in `$v0`.
 
